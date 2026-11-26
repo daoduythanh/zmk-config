@@ -65,6 +65,7 @@
 
 // Must be sourced after HRM-combo
 #include "includes/combos.dtsi"
+#include "includes/mods.dtsi"
 
 / {
 
@@ -75,15 +76,15 @@
             display-name = "Colemak";
 // ------------------------------------------------------------------------------------------------------------
 // |       |  1  |  2  |  3   |  4   |  5   |                   |  6   |  7    |  8    |  9   |   0   |       |
-// |       |  Q  |  W  |  F   |  P   |  B   |                   |  J   |  L    |  U    |  Y   |   '   |   -   |
-// |  ESC  |  A  |  R  |  S   |  T   |  G   |                   |  M   |  N    |  E    |  I   |   O   |   ;   |
-// |  TAB  |  Z  |  X  |  C   |  D   |  V   |  MUTE  |  |       |  K   |  H    |  ,    |  .   |   /   |   _   |
+// |       |  Q  |  W  |  F   |  P   |  B   |                   |  J   |  L    |  U    |  Y   | '/"   |   -   |
+// |  ESC  |  A  |  R  |  S   |  T   |  G   |                   |  M   |  N    |  E    |  I   |   O   | ;/:   |
+// |  TAB  |  Z  |  X  |  C   |  D   |  V   |  MUTE  |  |       |  K   |  H    |  ,    |  .   |   /   | -/_   |
 //               |     |      |      | SPACE|  BSPC  |  | DEL   | ENTER|       |       |      |
             bindings = <
 &none     &kp N1       &kp N2       &kp N3        &kp N4         &kp N5                                              &kp N6           &kp N7         &kp N8        &kp N9       &kp N0       &none
-&none     &kp Q        &kp W        &kp F         &kp P          &kp B                                               &kp J            &kp L          &kp U         &kp Y        &kp SQT      &kp MINUS
-&kp ESC   &hml LGUI A  &hml LALT R  &hml LCTRL S  &hml LSHIFT T  &kp G                                               &kp M            &hmr RSHIFT N  &hmr RCTRL E  &hmr RALT I  &hmr RGUI O  &kp SEMI
-&kp TAB   &kp Z        &kp X        &kp C         &lt SYMBOLS D  &kp V             &kp C_MUTE         &none          &kp K            &lt SYMBOLS H  &kp COMMA     &kp DOT      &kp FSLH     &kp UNDER
+&none     &kp Q        &kp W        &kp F         &kp P          &kp B                                               &kp J            &kp L          &kp U         &kp Y        &td_quote    &kp MINUS
+&kp ESC   &hml LGUI A  &hml LALT R  &hml LCTRL S  &hml LSHIFT T  &kp G                                               &kp M            &hmr RSHIFT N  &hmr RCTRL E  &hmr RALT I  &hmr RGUI O  &td_colon
+&kp TAB   &kp Z        &kp X        &kp C         &lt SYMBOLS D  &kp V             &kp C_MUTE         &none          &kp K            &lt SYMBOLS H  &kp COMMA     &kp DOT      &kp FSLH     &td_dash
                        &none        &none         &mo DEV        &lt NAVLEFT SPACE &lt NUMBERS BSPC   &lt MOUSE DEL  &lt NAVRIGHT RET &mo DEV        &none         &sl SYSTEM
             >;
 
@@ -114,7 +115,7 @@
 // ------------------------------------------------------------------------------------------------------------
 // |       |        |        |        |         |        |                   |          |         |        |       |       |       |
 // |       |        |        |        |         |        |                   | Ins      |  End    |  Up    | Home  | PgUp  |       |
-// |       |  GUI   |  ALT   |  CTRL  |  SHIFT  |        |                   | CapsWord |  Right  |  Down  | Left  |  PgDn |       |
+// |       |  GUI   |  ALT   |  CTRL  |  SHIFT  |        |                   | CapsWord |  Right  |  Down  | Left  | PgDn  |       |
 // |       |        |        |        |         |        |        |  |       | Redo     |  Paste  |  Copy  |  Cut  | Undo  |       |
 //                  |        |        |         |        |        |  |       |          |         |        |       |
             bindings = <
