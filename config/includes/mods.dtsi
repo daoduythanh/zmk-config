@@ -4,7 +4,7 @@
       compatible = "zmk,behavior-tap-dance";
       #binding-cells = <0>;
       tapping-term-ms = <190>;
-      bindings = <&kp SQT>, <&kp DQT>;
+      bindings = <&kp DQT>, <&kp SQT>;
     };
 
     td_colon: tap_dance_1 {
