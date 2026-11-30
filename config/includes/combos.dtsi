@@ -90,6 +90,6 @@
             key-positions = <RM3 RM2 RB1>;
             layers = <BASE>;
             bindings = <&kp GRAVE>; // `
-        }
+        };
     };
 };
