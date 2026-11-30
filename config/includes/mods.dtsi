@@ -1,10 +1,10 @@
 / {
   behaviors {
-    td_quote: tap_dance_0 {
+    td_quote: tap_dance_3 {
       compatible = "zmk,behavior-tap-dance";
       #binding-cells = <0>;
       tapping-term-ms = <190>;
-      bindings = <&kp DQT>, <&kp SQT>;
+      bindings = <&kp SQT>, <&kp DQT>;
     };
 
     td_colon: tap_dance_1 {
